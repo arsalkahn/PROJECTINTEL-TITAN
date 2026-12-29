@@ -25,7 +25,7 @@ The simulated project uses a configurable £1.25 million budget and a 12-month p
 
 ## Key Capabilities
 
-- **Project overview:** Dashboard Screenshots
+- **Project overview:** Dashboard Screenshots.
 
 The following screenshots show the local PROJECTINTEL TITAN v0.6 simulation environment.
 
