@@ -1,17 +1,19 @@
 # PROJECTINTEL / TITAN v0.6
+
 ### IT Project Command Centre | Simulation Lab & Decision Assurance
 
-**An independent software development project exploring AI-assisted IT project management, delivery monitoring and evidence-based decision support.**
+An independent software development project exploring AI-assisted IT project management, delivery monitoring and evidence-based decision support.
 
 PROJECTINTEL TITAN is a locally running project management simulation and evaluation environment. It brings together project delivery concepts, analytical tools and governance controls in one dashboard.
 
-> **Project status:** Local learning and evaluation build. Not a production-ready project management system.
+**Project status:** Local learning and evaluation build. Not a production-ready project management system.
 
 ## Project Overview
 
 TITAN uses a fictional CRM transformation scenario to explore how project teams can organise and assess complex delivery environments.
 
 The demonstration dataset includes:
+
 - 7 fictional project epics
 - 58 delivery tasks
 - 20 risks
