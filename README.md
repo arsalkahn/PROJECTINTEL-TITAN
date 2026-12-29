@@ -25,11 +25,21 @@ The simulated project uses a configurable £1.25 million budget and a 12-month p
 
 ## Key Capabilities
 
-- **Project overview:** Project status, delivery metrics and findings.
-- **Simulation Lab:** Generate synthetic project data and benchmark analytical checks.
+- **Project overview:** Dashboard Screenshots
+
+The following screenshots show the local PROJECTINTEL TITAN v0.6 simulation environment.
+
+1. Dashboard Overview
+
+The main IT project command centre and navigation interface..
+2. Simulation Lab
+
+The synthetic project simulation and evaluation environment
 - **Delivery planning:** Explore work packages, dependencies and delivery planning.
 - **Critical path and scenarios:** Examine schedule dependencies and potential delivery scenarios.
-- **Risk and decisions:** Record and review project risks and decisions.
+- 3. Risk & Decisions
+
+The project risk and decision management interface.
 - **AI-assisted analysis:** Advisory evidence reviews with human oversight.
 - **Earned Value Management:** Explore project performance using supplied PV, EV, AC and BAC inputs.
 - **Governance and controls:** Demonstrate role-based permissions, approval requirements and default-deny controls.
