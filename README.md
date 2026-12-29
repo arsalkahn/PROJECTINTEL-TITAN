@@ -34,7 +34,7 @@ The simulated project uses:
 - Synthetic project information
 - Offline simulation and evaluation capabilities
 
----
+![PROJECTINTEL TITAN v0.6 Architecture](titan-architecture.png)
 
 # 2. Dashboard Screenshots
 
