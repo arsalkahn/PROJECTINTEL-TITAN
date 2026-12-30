@@ -1,4 +1,4 @@
-# PROJECTINTEL TITAN v0.6
+# PROJECTINTEL TITAN v0.6 
 ### Simulation Lab + Evidence and Decision Assurance Edition
 
 **An independent IT project management simulation, delivery intelligence and decision assurance platform.**
