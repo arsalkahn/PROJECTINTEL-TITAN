@@ -31,6 +31,11 @@ Defaults:
 - Configurable synthetic budget: £1.25 million
 - Planning horizon: 12 months
 - Offline simulation, SVG donut and vertical column charts, and deterministic benchmark checks
+![Dashboard Overview](dashboard-overview.png)
+
+![Simulation Lab](Simulation%20Lab.png)
+
+![Risk and Decisions](Risk%20%26%20Decisions.png)
 
 ---
 
